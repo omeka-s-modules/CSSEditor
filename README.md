@@ -12,12 +12,11 @@ CSS Editor also allows you to include external stylesheets by entering their URL
 
 See the [Omeka S user manual](http://omeka.org/s/docs/user-manual/modules/csseditor/) for user documentation.
 
-# Copyright
-CSSEditor is Copyright © 2019-present Corporation for Digital Scholarship, Vienna, Virginia, USA http://digitalscholar.org
+## Copyright
 
-The Corporation for Digital Scholarship distributes the Omeka source code
-under the GNU General Public License, version 3 (GPLv3). The full text
-of this license is given in the license file.
+Copyright © 2019-present [Corporation for Digital Scholarship](https://digitalscholar.org)
+
+The Corporation for Digital Scholarship distributes the Omeka source code under the GNU General Public License, version 3 (GPLv3). The full text of this license is given in the license file.
 
 The Omeka name is a registered trademark of the Corporation for Digital Scholarship.
 
