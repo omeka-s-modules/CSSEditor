@@ -15,7 +15,7 @@ echo $this->pageTitle($this->translate('CSS Editor'));
         <label for="css"><?php echo $this->translate('CSS'); ?></label>
     </div>
     <div class="inputs">
-        <textarea rows="20" name="css" id="css"><?php echo (isset($css)) ? $css : ''; ?></textarea>
+        <textarea rows="20" name="css" id="css"><?php echo (isset($css)) ? $this->escapeHtml($css) : ''; ?></textarea>
     </div>
 </div>
 
